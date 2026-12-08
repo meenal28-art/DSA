@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #17152c;
+    color: white;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #f2a4ff;
+}
+
+header p {
+    color: #ddd;
+}
+
+.panel {
+    background: #292641;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #514b70;
+}
+
+h2 {
+    color: #f3b0ff;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input {
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+    flex: 1;
+    min-width: 150px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #d65de8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.reset {
+    background: #e45d68;
+}
+
+.display {
+    background: #24c9a5;
+    margin-top: 15px;
+}
+
+.info {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info div {
+    flex: 1;
+    background: #45415f;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.info span {
+    color: #f4b4ff;
+    font-weight: bold;
+}
+
+.list-display {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 130px;
+    padding: 20px;
+    border: 2px dashed #c7a9e8;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.node {
+    display: flex;
+    align-items: center;
+    background: #51447c;
+    border: 2px solid #e7a5ff;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.node .data {
+    padding: 18px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.node .pointer {
+    padding: 18px 12px;
+    background: #352d55;
+    color: #f3b0ff;
+    border-left: 2px solid #e7a5ff;
+}
+
+.arrow {
+    color: #52e5c1;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.null {
+    color: #ff9fa8;
+    font-weight: bold;
+}
+
+.empty {
+    color: #ddd;
+}
+
+#message {
+    background: #45415f;
+    padding: 15px;
+    border-radius: 8px;
+    color: #f4c4ff;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .info {
+        flex-direction: column;
+    }
+}

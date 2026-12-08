@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparse Matrix Visualizer</title>
+    <link rel="stylesheet" href="sparse.css">
+</head>
+<body>
+
+    <header>
+        <h1>Explore Sparse Matrix</h1>
+        <p>A sparse matrix contains mostly zero elements.</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Sparse Matrix Operations</h2>
+
+            <div class="controls">
+                <input type="number" id="row" placeholder="Row (0-4)" min="0" max="4">
+                <input type="number" id="col" placeholder="Column (0-4)" min="0" max="4">
+                <input type="number" id="value" placeholder="Enter value">
+
+                <button onclick="insertElement()">Insert</button>
+                <button onclick="deleteElement()">Delete</button>
+                <button onclick="searchElement()">Search</button>
+                <button class="reset" onclick="resetMatrix()">Reset</button>
+            </div>
+
+            <div class="info">
+                <div>
+                    <span>ROWS</span>
+                    <h2>5</h2>
+                </div>
+                <div>
+                    <span>COLUMNS</span>
+                    <h2>5</h2>
+                </div>
+                <div>
+                    <span>NON-ZERO ELEMENTS</span>
+                    <h2 id="count">0</h2>
+                </div>
+            </div>
+
+            <h2>Matrix Visualization</h2>
+            <div id="matrixDisplay" class="matrix"></div>
+
+            <h2>Triplet Representation</h2>
+            <p>Each row stores Row, Column and Value.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Row</th>
+                            <th>Column</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tripletDisplay"></tbody>
+                </table>
+            </div>
+
+            <p id="message">Ready to perform operations.</p>
+
+            <button class="display" onclick="displayMatrix()">
+                Display Matrix
+            </button>
+        </section>
+    </main>
+
+    <script src="sparse.js"></script>
+</body>
+</html>

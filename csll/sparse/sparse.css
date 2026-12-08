@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #17152c;
+    color: white;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #f2a4ff;
+    font-size: 32px;
+}
+
+header p {
+    color: #ddd;
+}
+
+.panel {
+    background: #292641;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #514b70;
+}
+
+h2 {
+    color: #f3b0ff;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input {
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 15px;
+    width: 130px;
+    min-width: 100px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #d65de8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.reset {
+    background: #e45d68;
+}
+
+.display {
+    background: #24c9a5;
+    margin-top: 15px;
+}
+
+.info {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info div {
+    flex: 1;
+    background: #45415f;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.info span {
+    color: #f4b4ff;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: repeat(5, 65px);
+    gap: 8px;
+    margin: 20px 0 30px;
+    overflow-x: auto;
+}
+
+.cell {
+    background: #45415f;
+    border: 1px solid #a98acb;
+    border-radius: 8px;
+    padding: 18px 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cell.nonzero {
+    background: #7d43a3;
+    border-color: #e7a5ff;
+    color: white;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #77708f;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: #51447c;
+    color: #f3b0ff;
+}
+
+td {
+    background: #45415f;
+}
+
+#message {
+    background: #45415f;
+    padding: 15px;
+    border-radius: 8px;
+    color: #f4c4ff;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .info {
+        flex-direction: column;
+    }
+
+    .matrix {
+        grid-template-columns: repeat(5, 55px);
+    }
+}

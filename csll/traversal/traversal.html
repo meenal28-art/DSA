@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked List Traversal</title>
+    <link rel="stylesheet" href="traversal.css">
+</head>
+<body>
+
+    <header>
+        <h1>Linked List Traversal</h1>
+        <p>Explore how traversal visits every node one by one.</p>
+    </header>
+
+    <main class="panel">
+        <h2>Traversal Operations</h2>
+
+        <div class="controls">
+            <input type="number" id="value" placeholder="Enter value">
+            <button onclick="insertNode()">Insert</button>
+            <button onclick="startTraversal()">Start Traversal</button>
+            <button onclick="nextNode()">Next</button>
+            <button onclick="resetTraversal()" class="reset">Reset</button>
+        </div>
+
+        <div class="info">
+            <div>
+                <span>HEAD</span>
+                <h2 id="headValue">NULL</h2>
+            </div>
+            <div>
+                <span>TOTAL NODES</span>
+                <h2 id="nodeCount">0</h2>
+            </div>
+            <div>
+                <span>CURRENT NODE</span>
+                <h2 id="currentNode">-</h2>
+            </div>
+        </div>
+
+        <h2>Linked List Visualization</h2>
+
+        <div id="listDisplay" class="list-display">
+            <p>Insert nodes to begin.</p>
+        </div>
+
+        <p id="message">Ready to perform traversal.</p>
+    </main>
+
+    <script src="traversal.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Tree Visualizer</title>
+    <link rel="stylesheet" href="bt.css">
+</head>
+<body>
+
+    <header>
+        <h1>Binary Tree Visualizer</h1>
+        <p>Explore insertion, deletion and tree traversals.</p>
+    </header>
+
+    <main class="panel">
+        <h2>Binary Tree Operations</h2>
+
+        <div class="controls">
+            <input type="number" id="value" placeholder="Enter value">
+            <button onclick="insertNode()">Insert</button>
+            <button onclick="searchNode()">Search</button>
+            <button onclick="deleteNode()">Delete</button>
+            <button class="reset" onclick="resetTree()">Reset</button>
+        </div>
+
+        <h2>Tree Traversals</h2>
+
+        <div class="controls">
+            <button onclick="traverse('inorder')">Inorder</button>
+            <button onclick="traverse('preorder')">Preorder</button>
+            <button onclick="traverse('postorder')">Postorder</button>
+            <button onclick="traverse('levelorder')">Level Order</button>
+        </div>
+
+        <div class="info">
+            <div>
+                <span>ROOT</span>
+                <h2 id="rootValue">NULL</h2>
+            </div>
+            <div>
+                <span>TOTAL NODES</span>
+                <h2 id="nodeCount">0</h2>
+            </div>
+        </div>
+
+        <h2>Tree Visualization</h2>
+
+        <div id="treeDisplay" class="tree-display">
+            <p class="empty">Binary Tree is empty. Insert a node to begin.</p>
+        </div>
+
+        <h2>Traversal Output</h2>
+        <div id="traversalOutput" class="output">
+            No traversal performed yet.
+        </div>
+
+        <p id="message">Ready to perform operations.</p>
+    </main>
+
+    <script src="bt.js"></script>
+</body>
+</html>

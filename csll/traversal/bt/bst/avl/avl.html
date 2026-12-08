@@ -1,0 +1,78 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVL Tree Visualizer</title>
+    <link rel="stylesheet" href="avl.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>AVL Tree Visualizer</h1>
+            <p>Self-Balancing Binary Search Tree</p>
+        </header>
+
+        <section class="panel">
+            <h2>Tree Operations</h2>
+
+            <div class="controls">
+                <input
+                    type="number"
+                    id="value"
+                    placeholder="Enter a number"
+                    step="1"
+                >
+
+                <button id="insertBtn">Insert</button>
+                <button id="deleteBtn">Delete</button>
+                <button id="searchBtn">Search</button>
+                <button id="resetBtn" class="reset">Reset</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Tree Traversals</h2>
+
+            <div class="controls">
+                <button data-traversal="inorder">Inorder</button>
+                <button data-traversal="preorder">Preorder</button>
+                <button data-traversal="postorder">Postorder</button>
+                <button data-traversal="levelorder">Level Order</button>
+            </div>
+        </section>
+
+        <div id="message" class="message" role="status">
+            Enter a number to begin.
+        </div>
+
+        <section class="tree-panel">
+            <h2>AVL Tree Structure</h2>
+            <div id="tree" class="tree-area">
+                <p class="empty">Tree is empty. Insert a number!</p>
+            </div>
+        </section>
+
+        <section class="panel output-panel">
+            <h2>Traversal Output</h2>
+            <p id="output">No traversal performed yet.</p>
+        </section>
+
+        <section class="panel info-panel">
+            <h2>AVL Tree Information</h2>
+            <p><strong>Balance Factor:</strong> Height of Left Subtree - Height of Right Subtree</p>
+            <p><strong>Balanced condition:</strong> Balance Factor must be -1, 0 or +1.</p>
+            <p><strong>Rotations:</strong> LL, RR, LR and RL.</p>
+        </section>
+
+        <footer>
+            <p>DSA Project | AVL Tree Visualizer</p>
+        </footer>
+    </main>
+
+    <script src="avl.js"></script>
+</body>
+</html>

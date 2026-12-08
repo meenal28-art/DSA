@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singly Linked List Visualizer</title>
+    <link rel="stylesheet" href="singly.css">
+</head>
+<body>
+
+    <header>
+        <h1>Explore Singly Linked List</h1>
+        <p>Each node contains data and a pointer to the next node.</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Linked List Operations</h2>
+
+            <div class="controls">
+                <input type="number" id="value" placeholder="Enter a value">
+
+                <button onclick="insertNode()">Insert</button>
+                <button onclick="deleteNode()">Delete</button>
+                <button onclick="searchNode()">Search</button>
+                <button onclick="resetList()" class="reset">Reset</button>
+            </div>
+
+            <div class="info">
+                <div>
+                    <span>HEAD</span>
+                    <h2 id="headValue">NULL</h2>
+                </div>
+                <div>
+                    <span>TOTAL NODES</span>
+                    <h2 id="nodeCount">0</h2>
+                </div>
+            </div>
+
+            <h2>Linked List Visualization</h2>
+
+            <div id="listDisplay" class="list-display">
+                <p class="empty">Linked List is empty. Insert a node to begin.</p>
+            </div>
+
+            <p id="message">Ready to perform operations.</p>
+
+            <button onclick="displayList()" class="display">
+                Display Linked List
+            </button>
+        </section>
+    </main>
+
+    <script src="singly.js"></script>
+</body>
+</html>

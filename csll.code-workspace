@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "csll",
+			"path": "../csll"
+		},
+		{
+			"name": "stack",
+			"path": "../csll/stack"
+		},
+		{
+			"name": "queue",
+			"path": "../csll/queue"
+		},
+		{
+			"name": "singly",
+			"path": "../csll/singly"
+		}
+	],
+	"settings": {}
+}

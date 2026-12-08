@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d25;
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    color: #c5a5ff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #b9b2d0;
+    margin-bottom: 30px;
+}
+
+.controls, .traversals {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+input {
+    padding: 12px;
+    width: 180px;
+    border: 1px solid #8063bd;
+    border-radius: 8px;
+    background: #211b3e;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #8055cf;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #a17ae8;
+}
+
+#message {
+    margin: 20px;
+    color: #d7c5ff;
+    min-height: 24px;
+}
+
+.tree-area {
+    background: #1b1634;
+    border: 1px solid #4d3d78;
+    border-radius: 15px;
+    min-height: 350px;
+    padding: 35px 15px;
+    overflow-x: auto;
+}
+
+#tree {
+    display: flex;
+    justify-content: center;
+    min-width: max-content;
+}
+
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 8px;
+}
+
+.node-value {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #8055cf;
+    border: 3px solid #c5a5ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.node-value.found {
+    background: #18875a;
+    border-color: #65efb0;
+}
+
+.children {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.child {
+    min-width: 55px;
+    padding-top: 35px;
+    position: relative;
+}
+
+.child::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 35px;
+    border-left: 2px solid #a17ae8;
+}
+
+.child:not(:only-child)::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-top: 2px solid #a17ae8;
+}
+
+.child:first-child::after {
+    left: 50%;
+    width: 50%;
+}
+
+.child:last-child::after {
+    width: 50%;
+}
+
+.output {
+    background: #211b3e;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.output h3 {
+    color: #c5a5ff;
+    margin-bottom: 10px;
+}
+
+#output {
+    color: #e1d6ff;
+    word-break: break-word;
+}
